@@ -1,22 +1,22 @@
 {
-  "run_at": "2026-12-21T15:34:22Z",
+  "run_at": "2026-12-22T00:42:22Z",
   "since": null,
   "sources": {
     "pymnts": {
       "status": "ok",
       "fetched": 200,
-      "added": 7,
-      "oldest": "2026-12-11",
-      "newest": "2026-12-21",
-      "seconds": 3.0
+      "added": 25,
+      "oldest": "2026-12-14",
+      "newest": "2026-12-22",
+      "seconds": 2.6
     },
     "finextra-payments": {
       "status": "ok",
       "fetched": 49,
-      "added": 1,
+      "added": 2,
       "oldest": "2026-11-06",
       "newest": "2026-12-21",
-      "seconds": 0.1
+      "seconds": 0.6
     },
     "finextra-headlines": {
       "status": "ok",
@@ -24,7 +24,7 @@
       "added": 0,
       "oldest": "2026-11-06",
       "newest": "2026-12-21",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     "thepaypers": {
       "status": "error",
@@ -33,7 +33,7 @@
     "ft-companies-financials": {
       "status": "ok",
       "fetched": 25,
-      "added": 1,
+      "added": 0,
       "oldest": "2026-12-16",
       "newest": "2026-12-21",
       "seconds": 0.5
@@ -44,7 +44,7 @@
       "added": 0,
       "oldest": "2026-12-10",
       "newest": "2026-12-10",
-      "seconds": 0.7
+      "seconds": 0.4
     },
     "rba-speeches": {
       "status": "ok",
@@ -52,7 +52,7 @@
       "added": 0,
       "oldest": "2026-12-15",
       "newest": "2026-12-15",
-      "seconds": 0.9
+      "seconds": 0.3
     },
     "treasury-au-consultations": {
       "status": "ok",
@@ -60,7 +60,7 @@
       "added": 0,
       "oldest": "2026-11-19",
       "newest": "2026-12-21",
-      "seconds": 1.2
+      "seconds": 1.0
     },
     "apra-news": {
       "status": "ok",
@@ -68,7 +68,7 @@
       "added": 0,
       "oldest": "2026-12-08",
       "newest": "2026-12-16",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "asic-news-proxy": {
       "status": "ok",
@@ -80,16 +80,16 @@
     },
     "austrac-proxy": {
       "status": "ok",
-      "fetched": 29,
+      "fetched": 31,
       "added": 1,
       "oldest": "2026-03-30",
-      "newest": "2026-12-18",
-      "seconds": 0.3
+      "newest": "2026-12-21",
+      "seconds": 0.2
     },
     "accc-proxy": {
       "status": "ok",
-      "fetched": 29,
-      "added": 1,
+      "fetched": 31,
+      "added": 0,
       "oldest": "2013-02-24",
       "newest": "2026-12-20",
       "seconds": 0.2
@@ -97,26 +97,26 @@
     "fed-press": {
       "status": "ok",
       "fetched": 20,
-      "added": 0,
+      "added": 1,
       "oldest": "2026-11-12",
-      "newest": "2026-12-17",
+      "newest": "2026-12-21",
       "seconds": 0.1
     },
     "ecb-press": {
       "status": "ok",
       "fetched": 15,
-      "added": 3,
+      "added": 0,
       "oldest": "2026-12-02",
       "newest": "2026-12-21",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "boe-news": {
       "status": "ok",
       "fetched": 50,
-      "added": 0,
-      "oldest": "2026-09-18",
-      "newest": "2026-12-18",
-      "seconds": 0.6
+      "added": 1,
+      "oldest": "2026-09-21",
+      "newest": "2026-12-21",
+      "seconds": 0.4
     },
     "fca-news": {
       "status": "ok",
@@ -132,7 +132,7 @@
       "added": 0,
       "oldest": "2026-12-11",
       "newest": "2026-12-11",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "bis-press": {
       "status": "ok",
@@ -140,7 +140,7 @@
       "added": 0,
       "oldest": "2026-11-10",
       "newest": "2026-12-18",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "bis-cbspeeches": {
       "status": "ok",
@@ -153,18 +153,18 @@
     "mas-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 2,
+      "added": 1,
       "oldest": "2017-10-23",
       "newest": "2026-12-18",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "hkma-press": {
       "status": "ok",
       "fetched": 437,
-      "added": 3,
+      "added": 0,
       "oldest": "2025-12-22",
       "newest": "2026-12-21",
-      "seconds": 0.9
+      "seconds": 0.6
     },
     "cfpb-newsroom": {
       "status": "ok",
@@ -175,26 +175,22 @@
       "seconds": 0.2
     },
     "occ-news": {
-      "status": "ok",
-      "fetched": 10,
-      "added": 0,
-      "oldest": "2026-12-01",
-      "newest": "2026-12-17",
-      "seconds": 0.3
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.occ.gov', port=443): Max retries exceeded with url: /rss/occ_news.xml (Caused by NewConnectionError(\"HTTPSConnection(host='www.occ.gov', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     "schemes-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 12,
-      "oldest": "2017-12-12",
+      "added": 10,
+      "oldest": "2016-09-27",
       "newest": "2026-12-21",
       "seconds": 0.5
     },
     "psps-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 3,
-      "oldest": "2015-08-13",
+      "added": 8,
+      "oldest": "2026-12-08",
       "newest": "2026-12-21",
       "seconds": 0.5
     },
@@ -204,7 +200,7 @@
       "added": 0,
       "oldest": null,
       "newest": null,
-      "seconds": 1.9
+      "seconds": 1.6
     },
     "treasury-au-media": {
       "status": "disabled"
