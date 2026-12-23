@@ -1,14 +1,14 @@
 {
-  "run_at": "2026-12-23T13:55:33Z",
+  "run_at": "2026-12-23T23:03:57Z",
   "since": null,
   "sources": {
     "pymnts": {
       "status": "ok",
       "fetched": 200,
-      "added": 6,
-      "oldest": "2026-12-15",
+      "added": 24,
+      "oldest": "2026-12-16",
       "newest": "2026-12-23",
-      "seconds": 2.8
+      "seconds": 3.1
     },
     "finextra-payments": {
       "status": "ok",
@@ -16,7 +16,7 @@
       "added": 2,
       "oldest": "2026-11-06",
       "newest": "2026-12-23",
-      "seconds": 0.1
+      "seconds": 0.6
     },
     "finextra-headlines": {
       "status": "ok",
@@ -24,7 +24,7 @@
       "added": 0,
       "oldest": "2026-11-06",
       "newest": "2026-12-23",
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "thepaypers": {
       "status": "error",
@@ -34,7 +34,7 @@
       "status": "ok",
       "fetched": 25,
       "added": 1,
-      "oldest": "2026-12-17",
+      "oldest": "2026-12-18",
       "newest": "2026-12-23",
       "seconds": 0.4
     },
@@ -44,7 +44,7 @@
       "added": 0,
       "oldest": "2026-12-10",
       "newest": "2026-12-10",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     "rba-speeches": {
       "status": "ok",
@@ -52,7 +52,7 @@
       "added": 0,
       "oldest": "2026-12-15",
       "newest": "2026-12-15",
-      "seconds": 0.2
+      "seconds": 0.6
     },
     "treasury-au-consultations": {
       "status": "ok",
@@ -60,7 +60,7 @@
       "added": 0,
       "oldest": "2026-11-19",
       "newest": "2026-12-21",
-      "seconds": 1.1
+      "seconds": 1.0
     },
     "apra-news": {
       "status": "ok",
@@ -68,15 +68,15 @@
       "added": 0,
       "oldest": "2026-12-08",
       "newest": "2026-12-16",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     "asic-news-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 3,
+      "added": 1,
       "oldest": "2026-08-12",
       "newest": "2026-12-23",
-      "seconds": 0.5
+      "seconds": 0.3
     },
     "austrac-proxy": {
       "status": "ok",
@@ -84,12 +84,12 @@
       "added": 0,
       "oldest": "2026-03-30",
       "newest": "2026-12-22",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "accc-proxy": {
       "status": "ok",
-      "fetched": 33,
-      "added": 1,
+      "fetched": 29,
+      "added": 0,
       "oldest": "2013-02-24",
       "newest": "2026-12-23",
       "seconds": 0.2
@@ -108,23 +108,23 @@
       "added": 0,
       "oldest": "2026-12-02",
       "newest": "2026-12-21",
-      "seconds": 0.5
+      "seconds": 0.7
     },
     "boe-news": {
       "status": "ok",
       "fetched": 50,
-      "added": 0,
-      "oldest": "2026-09-21",
-      "newest": "2026-12-22",
+      "added": 1,
+      "oldest": "2026-09-22",
+      "newest": "2026-12-23",
       "seconds": 0.4
     },
     "fca-news": {
       "status": "ok",
       "fetched": 20,
-      "added": 1,
+      "added": 0,
       "oldest": "2026-12-02",
       "newest": "2026-12-23",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "psr-proxy": {
       "status": "ok",
@@ -132,7 +132,7 @@
       "added": 0,
       "oldest": "2026-12-11",
       "newest": "2026-12-11",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "bis-press": {
       "status": "ok",
@@ -153,18 +153,18 @@
     "mas-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 4,
-      "oldest": "2018-01-08",
+      "added": 6,
+      "oldest": "2017-10-23",
       "newest": "2026-12-23",
       "seconds": 0.4
     },
     "hkma-press": {
       "status": "ok",
       "fetched": 437,
-      "added": 1,
+      "added": 0,
       "oldest": "2025-12-23",
       "newest": "2026-12-23",
-      "seconds": 1.9
+      "seconds": 1.0
     },
     "cfpb-newsroom": {
       "status": "ok",
@@ -172,7 +172,7 @@
       "added": 0,
       "oldest": "2025-03-31",
       "newest": "2026-12-10",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "occ-news": {
       "status": "ok",
@@ -185,16 +185,16 @@
     "schemes-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 17,
-      "oldest": "2026-12-09",
+      "added": 9,
+      "oldest": "2026-12-10",
       "newest": "2026-12-23",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "psps-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 8,
-      "oldest": "2016-11-05",
+      "added": 12,
+      "oldest": "2015-08-13",
       "newest": "2026-12-23",
       "seconds": 0.4
     },
@@ -204,7 +204,7 @@
       "added": 0,
       "oldest": null,
       "newest": null,
-      "seconds": 1.8
+      "seconds": 1.9
     },
     "treasury-au-media": {
       "status": "disabled"
