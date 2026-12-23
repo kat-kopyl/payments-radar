@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T06:08:04Z",
+  "run_at": "2026-12-23T13:55:33Z",
   "since": null,
   "sources": {
     "pymnts": {
@@ -8,15 +8,23 @@
       "added": 6,
       "oldest": "2026-12-15",
       "newest": "2026-12-23",
-      "seconds": 2.4
+      "seconds": 2.8
     },
     "finextra-payments": {
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.finextra.com/rss/channel.aspx?channel=payments"
+      "status": "ok",
+      "fetched": 49,
+      "added": 2,
+      "oldest": "2026-11-06",
+      "newest": "2026-12-23",
+      "seconds": 0.1
     },
     "finextra-headlines": {
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.finextra.com/rss/headlines.aspx"
+      "status": "ok",
+      "fetched": 51,
+      "added": 0,
+      "oldest": "2026-11-06",
+      "newest": "2026-12-23",
+      "seconds": 0.0
     },
     "thepaypers": {
       "status": "error",
@@ -28,7 +36,7 @@
       "added": 1,
       "oldest": "2026-12-17",
       "newest": "2026-12-23",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "rba-media-releases": {
       "status": "ok",
@@ -36,7 +44,7 @@
       "added": 0,
       "oldest": "2026-12-10",
       "newest": "2026-12-10",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     "rba-speeches": {
       "status": "ok",
@@ -44,7 +52,7 @@
       "added": 0,
       "oldest": "2026-12-15",
       "newest": "2026-12-15",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "treasury-au-consultations": {
       "status": "ok",
@@ -52,7 +60,7 @@
       "added": 0,
       "oldest": "2026-11-19",
       "newest": "2026-12-21",
-      "seconds": 1.2
+      "seconds": 1.1
     },
     "apra-news": {
       "status": "ok",
@@ -60,15 +68,15 @@
       "added": 0,
       "oldest": "2026-12-08",
       "newest": "2026-12-16",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "asic-news-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 13,
-      "oldest": "2026-12-09",
+      "added": 3,
+      "oldest": "2026-08-12",
       "newest": "2026-12-23",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "austrac-proxy": {
       "status": "ok",
@@ -76,7 +84,7 @@
       "added": 0,
       "oldest": "2026-03-30",
       "newest": "2026-12-22",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     "accc-proxy": {
       "status": "ok",
@@ -84,7 +92,7 @@
       "added": 1,
       "oldest": "2013-02-24",
       "newest": "2026-12-23",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "fed-press": {
       "status": "ok",
@@ -92,7 +100,7 @@
       "added": 0,
       "oldest": "2026-11-12",
       "newest": "2026-12-21",
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "ecb-press": {
       "status": "ok",
@@ -100,7 +108,7 @@
       "added": 0,
       "oldest": "2026-12-02",
       "newest": "2026-12-21",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "boe-news": {
       "status": "ok",
@@ -108,15 +116,15 @@
       "added": 0,
       "oldest": "2026-09-21",
       "newest": "2026-12-22",
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "fca-news": {
       "status": "ok",
       "fetched": 20,
-      "added": 0,
+      "added": 1,
       "oldest": "2026-12-02",
-      "newest": "2026-12-22",
-      "seconds": 0.0
+      "newest": "2026-12-23",
+      "seconds": 0.1
     },
     "psr-proxy": {
       "status": "ok",
@@ -124,7 +132,7 @@
       "added": 0,
       "oldest": "2026-12-11",
       "newest": "2026-12-11",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     "bis-press": {
       "status": "ok",
@@ -132,7 +140,7 @@
       "added": 0,
       "oldest": "2026-11-10",
       "newest": "2026-12-18",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     "bis-cbspeeches": {
       "status": "ok",
@@ -140,23 +148,23 @@
       "added": 0,
       "oldest": "2026-12-08",
       "newest": "2026-12-18",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     "mas-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 1,
-      "oldest": "2017-10-23",
-      "newest": "2026-12-18",
-      "seconds": 0.3
+      "added": 4,
+      "oldest": "2018-01-08",
+      "newest": "2026-12-23",
+      "seconds": 0.4
     },
     "hkma-press": {
       "status": "ok",
-      "fetched": 436,
+      "fetched": 437,
       "added": 1,
       "oldest": "2025-12-23",
       "newest": "2026-12-23",
-      "seconds": 0.2
+      "seconds": 1.9
     },
     "cfpb-newsroom": {
       "status": "ok",
@@ -164,7 +172,7 @@
       "added": 0,
       "oldest": "2025-03-31",
       "newest": "2026-12-10",
-      "seconds": 0.0
+      "seconds": 0.1
     },
     "occ-news": {
       "status": "ok",
@@ -172,27 +180,31 @@
       "added": 0,
       "oldest": "2026-12-01",
       "newest": "2026-12-17",
-      "seconds": 0.1
+      "seconds": 0.4
     },
     "schemes-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 9,
-      "oldest": "2016-09-27",
+      "added": 17,
+      "oldest": "2026-12-09",
       "newest": "2026-12-23",
       "seconds": 0.6
     },
     "psps-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 4,
-      "oldest": "2026-12-09",
+      "added": 8,
+      "oldest": "2016-11-05",
       "newest": "2026-12-23",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "emvco-news": {
-      "status": "error",
-      "error": "403 Client Error: Forbidden for url: https://www.emvco.com/feed/"
+      "status": "ok",
+      "fetched": 0,
+      "added": 0,
+      "oldest": null,
+      "newest": null,
+      "seconds": 1.8
     },
     "treasury-au-media": {
       "status": "disabled"
