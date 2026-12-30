@@ -1,21 +1,21 @@
 {
-  "run_at": "2026-12-30T06:38:51Z",
+  "run_at": "2026-12-30T23:33:31Z",
   "since": null,
   "sources": {
     "pymnts": {
       "status": "ok",
       "fetched": 200,
-      "added": 12,
-      "oldest": "2026-12-18",
+      "added": 27,
+      "oldest": "2026-12-21",
       "newest": "2026-12-30",
-      "seconds": 2.6
+      "seconds": 2.9
     },
     "finextra-payments": {
       "status": "ok",
       "fetched": 49,
-      "added": 0,
+      "added": 1,
       "oldest": "2026-11-06",
-      "newest": "2026-12-24",
+      "newest": "2026-12-30",
       "seconds": 0.1
     },
     "finextra-headlines": {
@@ -23,8 +23,8 @@
       "fetched": 51,
       "added": 0,
       "oldest": "2026-11-06",
-      "newest": "2026-12-29",
-      "seconds": 0.0
+      "newest": "2026-12-30",
+      "seconds": 0.1
     },
     "thepaypers": {
       "status": "error",
@@ -33,10 +33,10 @@
     "ft-companies-financials": {
       "status": "ok",
       "fetched": 25,
-      "added": 6,
-      "oldest": "2026-12-24",
+      "added": 4,
+      "oldest": "2026-12-27",
       "newest": "2026-12-30",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "rba-media-releases": {
       "status": "ok",
@@ -44,7 +44,7 @@
       "added": 0,
       "oldest": "2026-12-10",
       "newest": "2026-12-10",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     "rba-speeches": {
       "status": "ok",
@@ -73,22 +73,22 @@
     "asic-news-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 0,
+      "added": 15,
       "oldest": "2026-08-12",
       "newest": "2026-12-28",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "austrac-proxy": {
       "status": "ok",
-      "fetched": 18,
-      "added": 1,
-      "oldest": "2026-12-16",
+      "fetched": 11,
+      "added": 0,
+      "oldest": "2026-12-17",
       "newest": "2026-12-26",
       "seconds": 0.2
     },
     "accc-proxy": {
       "status": "ok",
-      "fetched": 24,
+      "fetched": 23,
       "added": 0,
       "oldest": "2023-04-01",
       "newest": "2026-12-24",
@@ -97,10 +97,10 @@
     "fed-press": {
       "status": "ok",
       "fetched": 20,
-      "added": 0,
-      "oldest": "2026-11-12",
-      "newest": "2026-12-29",
-      "seconds": 0.1
+      "added": 1,
+      "oldest": "2026-11-13",
+      "newest": "2026-12-30",
+      "seconds": 0.0
     },
     "ecb-press": {
       "status": "ok",
@@ -108,7 +108,7 @@
       "added": 0,
       "oldest": "2026-12-04",
       "newest": "2026-12-24",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     "boe-news": {
       "status": "ok",
@@ -128,11 +128,11 @@
     },
     "psr-proxy": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "added": 0,
-      "oldest": null,
-      "newest": null,
-      "seconds": 0.2
+      "oldest": "2023-02-25",
+      "newest": "2023-02-25",
+      "seconds": 0.3
     },
     "bis-press": {
       "status": "ok",
@@ -140,7 +140,7 @@
       "added": 0,
       "oldest": "2026-11-10",
       "newest": "2026-12-18",
-      "seconds": 0.4
+      "seconds": 0.8
     },
     "bis-cbspeeches": {
       "status": "ok",
@@ -155,12 +155,12 @@
       "fetched": 100,
       "added": 7,
       "oldest": "2017-10-23",
-      "newest": "2026-12-29",
+      "newest": "2026-12-30",
       "seconds": 0.3
     },
     "hkma-press": {
       "status": "ok",
-      "fetched": 439,
+      "fetched": 440,
       "added": 1,
       "oldest": "2025-12-30",
       "newest": "2026-12-30",
@@ -178,23 +178,23 @@
       "status": "ok",
       "fetched": 10,
       "added": 1,
-      "oldest": "2026-12-02",
-      "newest": "2026-12-29",
+      "oldest": "2026-12-04",
+      "newest": "2026-12-30",
       "seconds": 0.1
     },
     "schemes-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 9,
-      "oldest": "2026-12-17",
-      "newest": "2026-12-29",
+      "added": 8,
+      "oldest": "2026-12-19",
+      "newest": "2026-12-30",
       "seconds": 0.5
     },
     "psps-proxy": {
       "status": "ok",
       "fetched": 100,
-      "added": 8,
-      "oldest": "2016-11-05",
+      "added": 21,
+      "oldest": "2026-12-17",
       "newest": "2026-12-30",
       "seconds": 0.4
     },
